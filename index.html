@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="">
+  <title>My Portfolio</title>
+  <!-- Font awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+
+  <!-- by CND link -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+  <!-- font link -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Ancizar+Sans:ital,wght@0,100..1000;1,100..1000&family=Ancizar+Serif:ital,wght@0,300..900;1,300..900&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Underdog&display=swap"
+    rel="stylesheet">
+  <!-- Tailwind build Approach -->
+  <link rel="stylesheet" href="src/input.css">
+  <link rel="stylesheet" href="src/output.css">
+</head>
+
+<body>
+  <!-- ================= HEADER ==================== -->
+  <header class="relative flex justify-around items-center  w-[50%]  m-auto rounded-2xl px-5" id="header">
+
+    <h2 class="logo text-xl font-bold cursor-pointer"> <span>K</span>eshav</h2>
+
+    <ul class=" menuBar w-[60%] hidden justify-between items-center text-[16px]  md:flex">
+      <li> <a href="#home">Home</a></li>
+      <li> <a href="#about_section">About</a></li>
+      <li> <a href="#skills_sectiion">Skills</a></li>
+      <li> <a href="#project_section">Projects</a></li>
+      <li> <a href="#contact_section">Contact</a></li>
+    </ul>
+
+
+    <a class="menu-item" id="theme">
+      <span class="text-2xl cursor-pointer"><i class="uil uil-palette"></i></span>
+    </a>
+
+    <div class="text-2xl  cursor-pointer md:hidden">
+      <i class="fa-solid fa-bars" id="menuIcon"></i>
+    </div>
+
+
+
+  </header>
+
+  <!-- =========== HOME SECTION ============ -->
+  <section class="home_section">
+    <div class="hero_section_info">
+      <h2>hi there!</h2>
+      <p id="underline"></p>
+      <h1 id="name" class="font-bold">I'M <span>KESHAV</span></h1>
+      <h3 id="heading">Web Developer & UI/UX Designer</h3>
+      <h3 id="sub-heading">Frontend Web Developer | WordPress Developer | UI/UX Designer</h3>
+      <p id="short-description">I'm a passionate Web Developer skilled in creating responsive, user-friendly websites. I
+        love turning ideas
+        into clean, functional designs using modern web technologies.</p>
+
+      <div class="social-icons">
+        <a href="https://github.com/Keshav123-rawat" target="_blank"><i class="fab fa-github"></i></a>
+
+        <a href="https://www.linkedin.com/in/keshav-rawat-0748a537a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+          target="_blank"><i class="fab fa-linkedin"></i></a>
+
+        <a href="https://www.instagram.com/i_am.keshu?igsh=cnZtM2VlcjN2ZWs5" target="_blank"><i
+            class="fab fa-instagram"></i></a>
+
+        <a href=""><i class="fab fa-twitter"></i></a>
+
+      </div>
+
+      <button>
+        <a href="./img/resume.docx" class="btn" download="">Download Resume <i class="fa-solid fa-download"></i></a>
+      </button>
+    </div>
+
+    <div class="hero_img mt-10 md:mt-0 w-100 sm:w-100 md:w-96 lg:w-96">
+      <img src="img/1000241644.png" alt="">
+    </div>
+  </section>
+
+  <!-- ========================== THEME CUSTOMIZATION ========================= ---->
+  <div class="customize-theme">
+    <div class="card">
+      <h2>Customize your view</h2>
+      <p class="text-muted">Manage your Color end Background.</p>
+
+      <!------------------ PRIMARY COLORS ------------------->
+      <div class="color">
+        <h4>Color</h4>
+        <div class="choose-color">
+          <span class="color-1 active"></span>
+          <span class="color-2"></span>
+          <span class="color-3"></span>
+          <span class="color-4"></span>
+          <span class="color-5"></span>
+        </div>
+      </div>
+
+      <!-------------------- BACKGROUND COLORS --------------------->
+      <div class="background">
+        <h4>Background</h4>
+        <div class="choose-bg">
+          <div class="bg-1 active">
+            <span></span>
+            <h5 for="bg-1">Light</h5>
+          </div>
+
+          <div class="bg-2">
+            <span></span>
+            <h5>Dim</h5>
+          </div>
+
+          <div class="bg-3">
+            <span></span>
+            <h5 for="bg-3">Lights Out</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ======================= THEME CUSTOMIZATION END ======================= ---->
+
+
+  <!-- ============== ABOUT SECTION =============== -->
+  <section class="about-container relative" id="about_section">
+    <h1 class="text-4xl font-bold">About <span>Us</span></h1>
+    <p>Get to know more about my journey, skills and experience in web development</p>
+    <hr class="line">
+    <div class="about-us">
+      <div class="about-img-container w-[35%]">
+        <img src="img/1000241644.png" alt="">
+      </div>
+
+      <div class="about-info w-[50%]">
+        <h3>I am a passionate web developer who loves building modern and responsive websites.</h3>
+        <hr>
+        <p>Currently, I am learning full stack web development and building projects to strengthen my practical
+          knowledge. My goal is to become a professional web developer and work on real-world projects that solve
+          problems and help businesses grow.</p>
+
+        <div class="about-contact grid grid-cols-2">
+
+          <div>
+            <h4>Name:</h4>
+            <h5>Keshav Rawat</h5>
+          </div>
+
+          <div>
+            <h4>Phone:</h4>
+            <a href="tel:+918950961680">
+              <h5>+91 8950961680</h5>
+            </a>
+          </div>
+
+          <div>
+            <h4>Email:</h4>
+            <a href="mailto:keshav2634@gmail.com">
+              <h5>keshav2634@gmail.com</h5>
+            </a>
+          </div>
+
+          <div>
+            <h4>linkedin:</h4>
+            <a
+              href="https://www.linkedin.com/in/keshav-rawat-0748a537a?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">
+              <h5>Profile</h5>
+            </a>
+
+          </div>
+
+        </div>
+        <button class="btn" id="openPopup">Read More <span><i class="fa-solid fa-angle-right"></i></span></button>
+      </div>
+
+    </div>
+
+    <!-- ABOUT POPUP -->
+
+    <div class="popup" id="popup">
+
+      <div class="popup-content">
+
+        <span class="close" id="closePopup">&times;</span>
+
+        <h2>Who <span>I Am</span></h2>
+        <p><span>Hello,</span>I'm <span><b>Keshav Rawat</b></span>, a passionate Web Developer from India. I enjoy
+          creating
+          modern, responsive and user-friendly website using the latest web technologies.</p>
+
+        <h2>What <span>I Do</span></h2>
+        <p>I specialize in front-end web development and creating responsive website using modern technologies.</p>
+
+        <h2>My <span>Skills</span></h2>
+        <p>I work with technologies like HTML, CSS, JavaScript, Tailwind CSS, WordPress, GitHub. These tools help me
+          create modern website and manage projects efficiently</p>
+
+        <h2>My Learning <span>Journey</span></h2>
+        <p>I am always learning new web development technologies and improving my coding skills. I enjoy exploring new
+          tools and frameworks to stay updated with the latest industry trends.</p>
+
+        <h2>My <span>Goal</span></h2>
+        <p>My goal is to become a professional Full Stack Web Developer and work on real-world projects that solve
+          problems and help businesses grow online</p>
+
+        <a href="tel:+918950961680">
+          <button class="btn">Contact Me <i class="fa-solid fa-angle-right"></i></button>
+        </a>
+
+      </div>
+
+    </div>
+
+
+  </section>
+  <!-- ============== ABOUT SECTION END =============== -->
+
+
+  <!-- ==================== SKILLS SECTION ================ -->
+  <section class="skills-section" id="skills_sectiion">
+    <h1 class="text-4xl font-bold">Technical <span>Skills</span></h1>
+    <p>Technologies and tools I use for Web Development.</p>
+    <hr class="line">
+
+    <div class="skills-container">
+
+      <div class="skills-grid">
+        <button>HTML5</button>
+        <button>CSS</button>
+        <button>JAVASCRIPT</button>
+        <button>JQUERY</button>
+        <button>WORDPRESS</button>
+        <button>FIGMA</button>
+        <button>BOOTSTRAP</button>
+        <button>GITHUB</button>
+        <button>MySQL</button>
+        <button>TAILWIND CSS</button>
+        <button>MANAGEMENT</button>
+        <button>LEADERSHIP</button>
+      </div>
+
+      <div class="skills w-[45%]">
+
+        <div class="skill">
+
+          <span>HTML5</span>
+
+          <div class="progress">
+            <div class="progress-bar html">
+              <span>95%</span>
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="skill">
+
+          <span>CSS</span>
+
+          <div class="progress">
+            <div class="progress-bar css">
+              <span>80%</span>
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="skill">
+
+          <span>JAVASCRIPT</span>
+
+          <div class="progress">
+            <div class="progress-bar javascript">
+              <span>85%</span>
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="skill">
+
+          <span>WORDPRESS</span>
+
+          <div class="progress">
+            <div class="progress-bar wordpress">
+              <span>90%</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================== PROJECT SECTION ====================== -->
+  <section class="projects-section" id="project_section">
+    <h1 class="text-4xl font-bold text-center">All <span>Projects</span></h1>
+    <p>A collection of projects I have built using modern web techologies</p>
+    <hr class="line">
+    <div class="project-container">
+
+      <div class="project-card">
+        <a href="/projects/ecommercewebsite/index.html" target="_blank">
+          <div class="project-img">
+            <img src="img/project01.png" alt="">
+          </div>
+        </a>
+        <div class="project-info">
+          <h1>E-commerce Website</h1>
+          <p>Shop smart, Shop easy.</p>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <span>jQuery</span>
+          <div>
+            <a href="https://github.com/Keshav123-rawat/E-commerce-Website" target="_blank">
+              <button class="flex gap-1" id="github"><i class="fab fa-github"></i> GitHub</button>
+            </a>
+            <a href="projects/ecommercewebsite/index.html" target="_blank">
+              <button class="flex gap-1" id="explore"><i class="fa-solid fa-compass"></i>
+                Explore</button>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- project 02 -->
+      <div class="project-card">
+        <a href="projects/SocialMediaClone/" target="_blank">
+          <div class="project-img">
+            <img src="img/project4.png" alt="">
+          </div>
+        </a>
+        <div class="project-info">
+          <h1>Social Media Clone</h1>
+          <p>Connect and share with people.</p>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <div>
+            <a href="https://github.com/Keshav123-rawat/Social-Media-Clone" target="_blank">
+              <button class="flex gap-1" id="github"><i class="fab fa-github"></i> GitHub</button>
+            </a>
+            <a href="projects/SocialMediaClone/" target="_blank">
+              <button class="flex gap-1" id="explore"><i class="fa-solid fa-compass"></i>
+                Explore</button>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- Project 03 -->
+      <div class="project-card">
+        <a href="projects/Landing page/index.html" target="_blank">
+          <div class="project-img">
+            <img src="img/project5.png" alt="">
+          </div>
+        </a>
+        <div class="project-info">
+          <h1>Landing Page</h1>
+          <p>Explore the world with ease.</p>
+          <span>HTML</span>
+          <span>CSS</span>
+          <div>
+            <a href="https://github.com/Keshav123-rawat/Landing-page" target="_blank">
+              <button class="flex gap-1" id="github"> <i class="fab fa-github"></i> GitHub</button>
+            </a>
+            <a href="projects/Landing page/index.html" target="_blank">
+              <button class="flex gap-1" id="explore"><i class="fa-solid fa-compass"></i>
+                Explore</button>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+      <!-- project 04 -->
+      <div class="project-card">
+        <a href="projects/Metro/index.html" target="_blank">
+          <div class="project-img">
+            <img src="img/project3.png" alt="">
+          </div>
+        </a>
+        <div class="project-info">
+          <h1>Construction Website</h1>
+          <p>Building the future today.</p>
+          <span>HTML</span>
+          <span>CSS</span>
+          <span>JavaScript</span>
+          <div>
+            <a href="https://github.com/Keshav123-rawat/Construction-Website/tree/main" target="_blank">
+              <button class="flex gap-1" id="github"><i class="fab fa-github"></i> GitHub</button>
+            </a>
+            <a href="projects/Metro/index.html" target="_blank">
+              <button class="flex gap-1" id="explore"><i class="fa-solid fa-compass"></i>
+                Explore</button>
+            </a>
+          </div>
+        </div>
+      </div>
+
+
+    </div>
+  </section>
+
+  <!-- ===================== CERTIFICATIONS SECTION ====================== -->
+  <section class="certifications-section">
+    <h1 class="text-4xl font-bold">Certifica<span>tions</span></h1>
+    <p>Certifications and courses that enhanced my technical skills</p>
+    <hr class="line">
+
+    <div class="certifications">
+
+      <div class="certification-card">
+
+        <a href="img/WordPresCertificate.png" target="_blank">
+          <div class="certification-img">
+            <img src="img/WordPresCertificate.png" alt="">
+          </div>
+        </a>
+
+        <div class="certification-contect">
+          <h3>WordPress Certificate</h3>
+          <p>Issued by Shubh Technologies </p>
+          <p>This certificate proves my knowledge of WordPress.</p>
+
+          <a href="img/WordPresCertificate.png" target="_blank">
+            <button class="btn">View <i class="fa-solid fa-rocket"></i> </button>
+          </a>
+        </div>
+      </div>
+
+      <!-- card 2 -->
+      <div class="certification-card">
+        <a href="img/JS Certificate.png" target="_blank">
+          <div class="certification-img">
+            <img src="img/JS Certificate.png" alt="">
+          </div>
+        </a>
+
+        <div class="certification-contect">
+          <h3>HTML & CSS Certificate</h3>
+          <p>Issued by Great Learning</p>
+          <p>This certificate proves my knowledge of HTML and CSS.</p>
+
+          <a href="img/JS Certificate.png" target="_blank">
+            <button class="btn">View <i class="fa-solid fa-rocket"></i></button>
+          </a>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="certification-card">
+        <a href="img/CSS HTML Certificate.png" target="_blank">
+          <div class="certification-img">
+            <img src="img/CSS HTML Certificate.png" alt="">
+          </div>
+        </a>
+        <div class="certification-contect">
+          <h3>HTML & CSS Certificate</h3>
+          <p>Issued by Great Learning</p>
+          <p>This certificate proves my knowledge of HTML and CSS.</p>
+
+          <a href="img/CSS HTML Certificate.png" target="_blank">
+            <button class="btn">View <i class="fa-solid fa-rocket"></i> </button>
+          </a>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="certification-card">
+        <a href="img/git Github.png" target="_blank">
+          <div class="certification-img">
+            <img src="img/git Github.png" alt="">
+          </div>
+        </a>
+        <div class="certification-contect">
+          <h3>HTML & CSS Certificate</h3>
+          <p>Issued by Great Learning</p>
+          <p>This certificate proves my knowledge of HTML and CSS.</p>
+
+          <a href="img/git Github.png" target="_blank">
+            <button class="btn">View <i class="fa-solid fa-rocket"></i></button>
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===================== CONTACT SECTION ====================== -->
+  <section class="contact-section" id="contact_section">
+    <h1 class="text-center font-bold text-3xl">Get In <span>Touch</span> </h1>
+    <p class="text-center">Let's access your project</p>
+
+    <div class="contact">
+      <div class="contact-img">
+        <img src="img/1000241644.png" width="400" alt="">
+        <div id="messageIcon"><img src="img/meg.png" alt=""></div>
+      </div>
+      <div class="contact-info">
+        <fieldset>
+          <form action="">
+            <div>
+              <input class="input" type="text" placeholder="First name">
+              <input class="input" type="text" placeholder="Last name">
+            </div>
+            <div>
+              <input type="email" placeholder="Email Address">
+            </div>
+            <textarea rows="5" placeholder="Text Message..."></textarea>
+            <button class="btn" type="submit">Submit <span><i class="fa-solid fa-angle-right"></i></span></button>
+          </form>
+        </fieldset>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- =========================== FOOTER SECTION ======================= -->
+  <footer class="portfolio-footer">
+    <div class="footer-content flex justify-between items-center">
+      <div>
+        <h3>Keshav <span>Rawat</span></h3>
+        <p>Let's work together! Feel free to reach out.</p>
+      </div>
+
+      <ul class="footer-menuBar gap-5 w-[25%] justify-between text-[16px] flex">
+        <li> <a href="#">Home</a></li>
+        <li> <a href="#about_section">About</a></li>
+        <li> <a href="#skills_sectiion">Skills</a></li>
+        <li> <a href="#project_section">Services</a></li>
+        <li> <a href="#contact_section">Contact</a></li>
+      </ul>
+
+
+      <div class="footer-buttons">
+        <a href="tel:+918950961680" class="btn call-btn"><i class="fa-solid fa-phone"></i> Call Me</a>
+        <a href="mailto:keshav2634@gmail.com" class="btn email-btn"><i class="fa-solid fa-message"></i> Email Me</a>
+      </div>
+
+    </div>
+    <p class="copyright text-center">© 2026 Your Name. All Rights Reserved.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+
+</html>
